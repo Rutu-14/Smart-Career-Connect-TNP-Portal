@@ -72,7 +72,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'tnp',
         'USER': 'root',
-        'PASSWORD': 'Rutuja#2002',
+        'PASSWORD': 'Password',
         'HOST': 'localhost',
         'PORT': '3306',
     }
@@ -133,7 +133,7 @@ EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True
 EMAIL_HOST_USER = 'keyinfo9922@gmail.com' 
-EMAIL_HOST_PASSWORD = 'qfvi jmit laca svxh' 
+EMAIL_HOST_PASSWORD = 'qfui jmit laca svxh' 
 DEFAULT_FROM_EMAIL = 'noreply<no_reply@domain.com>'
 
 
